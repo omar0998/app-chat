@@ -1,0 +1,12 @@
+langchain==1.0.1
+langchain-community==0.4
+langchain-core==1.0.0
+langchain-mistralai==1.0.1
+langchain-text-splitters==1.0.0
+langchain-classic==1.0.0
+chromadb
+python-dotenv==1.0.0
+colorama==0.4.6
+tiktoken==0.9.0
+streamlit==1.50.0
+streamlit-chat==0.1.1
